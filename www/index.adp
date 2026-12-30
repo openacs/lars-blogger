@@ -51,7 +51,7 @@
         </include-optional>
       </div>
       <if @display_categories@ eq 1 and @categories:rowcount@ gt 0>
-        <div class="lars_blogger_portlet">
+        <div class="lars_blogger_portlet lars_blogger_categories">
           <h2>#lars-blogger.Categories#</h2>
           <multiple name="categories">
             <a href="@package_url_with_extras@cat/@categories.category_short_name@">@categories.category_name@</a><br>
@@ -60,7 +60,7 @@
       </if>
       <if @sw_cats@ gt 0>
         <if @sw_categories:rowcount@ gt 0>
-        <div class="lars_blogger_portlet">
+        <div class="lars_blogger_portlet lars_blogger_categories">
          <multiple name="sw_categories">
            <h2>@sw_categories.tree_name@</h2>
            <group column="tree_id">
