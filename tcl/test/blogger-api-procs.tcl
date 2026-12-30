@@ -60,7 +60,7 @@ aa_register_case -cats web -init_classes {
     Make a new post.
     Tests blogger.newPost
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
     set content "<b>[ad_generate_random_string]</b>"
     set publish_p 1
@@ -89,7 +89,7 @@ aa_register_case -cats web -init_classes {
     Edit a post.
     Tests blogger.editPost
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
     set content_1 "[ad_generate_random_string]"
     set content_2 "[ad_generate_random_string]"
@@ -127,7 +127,7 @@ aa_register_case -cats web -init_classes {
     List blogs to which this user can post.
     Tests blogger.getUsersBlogs
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
 
     aa_run_with_teardown -rollback -test_code {
@@ -151,7 +151,7 @@ aa_register_case -cats web -init_classes {
     Get user info.
     Test blogger.getUserInfo
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
 
     aa_run_with_teardown -rollback -test_code {
@@ -170,7 +170,7 @@ aa_register_case -cats web -init_classes {
     Get a single post.
     Test blogger.getPost
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
     set content "<b>[ad_generate_random_string]</b>"
     set publish_p 1
@@ -202,7 +202,7 @@ aa_register_case -cats web -init_classes {
     Get recent posts.
     Tests blogger.getRecentPosts
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
     set content1 "<b>[ad_generate_random_string]</b>"
     set content2 "<b>[ad_generate_random_string]</b>"
@@ -251,7 +251,7 @@ aa_register_case -cats web -init_classes {
     Delete post.
     Tests blogger.deletePost
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
     set appkey ""
     set content "<b>[ad_generate_random_string]</b>"
     set publish_p 1

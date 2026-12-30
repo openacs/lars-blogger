@@ -12,7 +12,7 @@ aa_register_case -cats web -init_classes {
     Test new, edit and get post functions. 
     metaWeblog.newPost, metaWeblog.editPost, metaWeblog.getPost, metaWeblog.getRecentPosts
 } {
-    set url [ad_url][xmlrpc::url]
+    set url [string trimright [acs::test::url] /][xmlrpc::url]
 
     set orig_content_text "<b>[ad_generate_random_string]</b>"
     set new_content_text "<b>[ad_generate_random_string]</b>"
